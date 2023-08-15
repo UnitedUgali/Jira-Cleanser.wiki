@@ -12,7 +12,7 @@ For people, who use Visual Studio and know how to use Git:
     3. API_TOKEN=`<your api token>`
 4. On the very bottom of the script uncomment the functions you want to use
 5. Run the script
-6. Done 🙂
+6. Done ✨ 
 
 ---
 
