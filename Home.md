@@ -1,4 +1,4 @@
-The Jira Cleaner is a script, written in Typescript. It cleans your entire Atlassian cloud environment from unwanted Jira components life f.e. screens, workflows, etc. as long as they are not assigned/used by another component above in the hierarchy. For example, a screen can only be deleted if it is not assigned to a screen scheme.
+The Jira Cleaner is a script, written in Typescript. It cleans your entire Atlassian cloud environment from unwanted Jira components like f.e. screens, workflows, etc. as long as they are not assigned/used by another component above in the hierarchy. For example, a screen can only be deleted if it is not assigned to a screen scheme.
 
 ## 🚀 Short version
 
