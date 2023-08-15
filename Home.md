@@ -50,8 +50,9 @@ or by…
     3. Type `tsc app.ts` and press enter
     4. Type `npm  app.js` and press enter
     
-    Done 🙂 
-    Enjoy your clean Atlassian environment ✨
+    
+Done 🙂 
+Enjoy your clean Atlassian environment ✨
     
 
 <aside>
