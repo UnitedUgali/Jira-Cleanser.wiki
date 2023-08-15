@@ -38,8 +38,7 @@ The Jira Cleaner is a script, written in Typescript. It cleans your entire Atlas
     8. Copy the token
     9. Paste it in your file with the name `.env` behind the API_TOKEN= value
     10. Paste your email address, which you use for your Atlassian environment behind the EMAIL= value
-    11. Paste your Atlassian URL with the following suffix **/rest/api/3/** behind the ATLASSIAN_URL= value. It then should look something like: `https://yourdomain.atlassian.net/rest/api/3/` 
-    ****The last / is important!
+    11. Paste your Atlassian URL with the following suffix **/rest/api/3/** behind the ATLASSIAN_URL= value. It then should look something like: `https://yourdomain.atlassian.net/rest/api/3/` The last / is important!
     12. Save the file
 4. Copy the content of the script ( app.ts ) in your own app.ts in Visual Studio (or pull the repository)
 5. In the file app.ts navigate to line 344 and uncomment the functions you want to apply by deleting the ‘//’ at the beginning of the line. You may do this with all functions at once but I recommend doing this one by one for safety reason. 
