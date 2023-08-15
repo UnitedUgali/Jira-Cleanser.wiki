@@ -71,8 +71,7 @@ or …
     1. Navigate to the directory of your script
     2. Type `tsc app.ts` and press enter
     3. Type `npm app.js` and press enter
-3. Done 🙂
-Enjoy your clean Atlassian environment ✨
+3. Done! Enjoy your clean Atlassian environment ✨
 
 ---
 
