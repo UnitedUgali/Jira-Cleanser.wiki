@@ -76,9 +76,8 @@ or …
 
 Done 🙂
 
----
-
 Enjoy your clean Atlassian environment ✨
 
+---
 
 ⚠️ Warning: Do not change these methods to delete other components like f.e. fields, issuetypes, etc. It - will - wipe - your - entire - Atlassian - instance of these components, whether they’re in use or not!
