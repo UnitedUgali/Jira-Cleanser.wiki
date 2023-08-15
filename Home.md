@@ -7,9 +7,9 @@ For people, who use Visual Studio and know how to use Git:
 1. Pull the repository
 2. Install dotenv
 3. Paste the following variables in your dotenv file
-    1. EMAIL=<your email address for your atlassian environment>
+    1. EMAIL=`<your email address for your atlassian environment>`
     2. ATLASSIAN_URL=`https://<yourdomain>.atlassian.net/rest/api/3/`
-    3. API_TOKEN=<your api token>
+    3. API_TOKEN=`<your api token>`
 4. On the very bottom of the script uncomment the functions you want to use
 5. Run the script
 
