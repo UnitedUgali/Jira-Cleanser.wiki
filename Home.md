@@ -1,6 +1,8 @@
 The Jira Cleaner is a script, written in Typescript. It cleans your entire Atlassian cloud environment from unwanted Jira components life f.e. screens, workflows, etc. as long as they are not assigned/used by another component above in the hierarchy. For example, a screen can only be deleted if it is not assigned to a screen scheme.
 
-## 📋 How to use it
+## 📋 Step-by-step guide
+
+If you know how to use GitHub and Visual Studio skip this and scroll down to the short version  
 
 ### 💺 Set yourself up in TypeScript
 
@@ -22,7 +24,7 @@ The Jira Cleaner is a script, written in Typescript. It cleans your entire Atlas
 
 1. Install dotenv with `npm install dotenv --save`
 2. In the same folder, where the upper script is located: Create a file with the name `.env`
-3. Write in this `.env`-file *in separate lines* the following in capital letters:
+3. Write in this `.env`file *in separate lines* the following in capital letters:
     1. EMAIL=
     2. ATLASSIAN_URL=
     3. API_TOKEN=
@@ -44,10 +46,11 @@ The Jira Cleaner is a script, written in Typescript. It cleans your entire Atlas
 
 ### 📄 Prepare the script
 
-1. Copy the content of the script ( app.ts ) in your own app.ts in Visual Studio (or pull the repository)
-2. In the script navigate to line 344 and uncomment the functions you want to use. Do this by deleting the ‘//’ at the beginning of the line of the function you want to use. You may do this with all functions at once but I recommend doing this one by one for safety reasons.
+1. Open the script app.ts in this Github repository
+2. Copy the entire content in your own app.ts in Visual Studio 
+3. In the script navigate to line 344 and uncomment the functions you want to use. Do this by deleting the ‘//’ at the beginning of the line of the function you want to use. You may do this with all functions at once but I recommend doing this one by one for safety reasons.
 
-### 🚀 Run
+### 🏎️ Run
 
 1. You may either run the script directly with the ▶️-button in Visual Studio
 or …
@@ -55,6 +58,21 @@ or …
     1. Navigate to the directory of your script
     2. Type `tsc app.ts` and press enter
     3. Type `npm app.js` and press enter
+
+Done 🙂
+
+## 🚀 Short version
+
+For people, who use Visual Studio and know how to use Git:
+
+1. Pull the repository
+2. Install dotenv
+3. Paste the following variables in your dotenv file
+    1. EMAIL=<your email address for your atlassian environment>
+    2. ATLASSIAN_URL=`https://<yourdomain>.atlassian.net/rest/api/3/`
+    3. API_TOKEN=<your api token>
+4. On the very bottom of the script uncomment the functions you want to use
+5. Run the script
 
 Done 🙂
 
