@@ -1,8 +1,23 @@
 The Jira Cleaner is a script, written in Typescript. It cleans your entire Atlassian cloud environment from unwanted Jira components life f.e. screens, workflows, etc. as long as they are not assigned/used by another component above in the hierarchy. For example, a screen can only be deleted if it is not assigned to a screen scheme.
 
-## 📋 Step-by-step guide
+## 🚀 Short version
 
-If you know how to use GitHub and Visual Studio skip this and scroll down to the short version  
+For people, who use Visual Studio and know how to use Git:
+
+1. Pull the repository
+2. Install dotenv
+3. Paste the following variables in your dotenv file
+    1. EMAIL=<your email address for your atlassian environment>
+    2. ATLASSIAN_URL=`https://<yourdomain>.atlassian.net/rest/api/3/`
+    3. API_TOKEN=<your api token>
+4. On the very bottom of the script uncomment the functions you want to use
+5. Run the script
+
+Done 🙂
+
+---
+
+## 📋 Step-by-step guide
 
 ### 💺 Set yourself up in TypeScript
 
@@ -61,28 +76,9 @@ or …
 
 Done 🙂
 
-***
-
-
-## 🚀 Short version
-
-For people, who use Visual Studio and know how to use Git:
-
-1. Pull the repository
-2. Install dotenv
-3. Paste the following variables in your dotenv file
-    1. EMAIL=<your email address for your atlassian environment>
-    2. ATLASSIAN_URL=`https://<yourdomain>.atlassian.net/rest/api/3/`
-    3. API_TOKEN=<your api token>
-4. On the very bottom of the script uncomment the functions you want to use
-5. Run the script
-
-Done 🙂
-
-
-***
-
+---
 
 Enjoy your clean Atlassian environment ✨
+
 
 ⚠️ Warning: Do not change these methods to delete other components like f.e. fields, issuetypes, etc. It - will - wipe - your - entire - Atlassian - instance of these components, whether they’re in use or not!
