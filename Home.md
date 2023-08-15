@@ -55,8 +55,7 @@ Done 🙂
     8. Copy the token
     9. Paste it in your file with the name `.env` behind the API_TOKEN= value
     10. Paste your email address, which you use for your Atlassian environment behind the EMAIL= value
-    11. Paste your Atlassian URL with the following suffix **/rest/api/3/** behind the ATLASSIAN_URL= value. It then should look something like: `https://yourdomain.atlassian.net/rest/api/3/`
-    ****The last / is important!
+    11. Paste your Atlassian URL with the following suffix **/rest/api/3/** behind the ATLASSIAN_URL= value. It then should look something like: `https://yourdomain.atlassian.net/rest/api/3/` (The last / is important!)
     12. Save the file
 
 ### 📄 Prepare the script
