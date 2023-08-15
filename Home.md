@@ -50,7 +50,7 @@ If you know how to use GitHub and Visual Studio skip this and scroll down to the
 2. Copy the entire content in your own app.ts in Visual Studio 
 3. In the script navigate to line 344 and uncomment the functions you want to use. Do this by deleting the ‘//’ at the beginning of the line of the function you want to use. You may do this with all functions at once but I recommend doing this one by one for safety reasons.
 
-### 🏎️ Run
+### 🏎️ Run the script
 
 1. You may either run the script directly with the ▶️-button in Visual Studio
 or …
