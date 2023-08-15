@@ -61,6 +61,9 @@ or …
 
 Done 🙂
 
+***
+
+
 ## 🚀 Short version
 
 For people, who use Visual Studio and know how to use Git:
@@ -75,6 +78,10 @@ For people, who use Visual Studio and know how to use Git:
 5. Run the script
 
 Done 🙂
+
+
+***
+
 
 Enjoy your clean Atlassian environment ✨
 
