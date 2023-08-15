@@ -18,7 +18,7 @@ The Jira Cleaner is a script, written in Typescript. It cleans your entire Atlas
     
 7. Run it with the **Debug** button
 
-### 🔑 Prepare a  file with access credentials for your Jira environment with dotenv 
+### 🔑 Give the script access to your Atlassian environment 
 
 1. Install dotenv with `npm install dotenv --save`
 2. In the same folder, where your script is located: Create a file with the name `.env`
@@ -42,12 +42,12 @@ API_TOKEN=
     ****The last / is important!
     12. Save the file
 
-### 📄 Prepare the script itself 
+### 📄 Prepare the script
 
 1. Copy the content of the script ( app.ts ) in your own app.ts in Visual Studio (or pull the repository)
 2. In the script navigate to line 344 and uncomment the functions you want to use. Do this by deleting the ‘//’ at the beginning of the line of the function you want to use. You may do this with all functions at once but I recommend doing this one by one for safety reasons. 
 
-### 🚀 Run the script 
+### 🚀 Run
 
 1. You may either run the script directly with the ▶️-button in Visual Studio 
 or …
